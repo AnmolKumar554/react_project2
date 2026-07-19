@@ -1,0 +1,41 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    background-color: black;
+    color: white;
+}
+#decide{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+}
+#decide button{
+    background-color: brown;
+    color: white;
+    border-radius: 15px;
+    width: 75px;
+}
+#main-item{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 500px;
+    
+}
+#main-item div{
+
+    height: 200px;
+    width: 200px;
+    border-radius: 15px;
+    border-style: solid;
+    border-color: white;
+    /* background-color: red */
+    
+}
+#main-item div img{
+    height: 200px;
+    width: 200px;
+    border-radius: 15px;
+}
